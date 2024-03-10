@@ -84,7 +84,9 @@ First click the field next to the run target (which should be "My Mac").
 Second click `secondlife-bin` in the resulting list.
 
 The next thing you will need to do is edit the scheme.  To do this, the following image provides steps to get to open the "Edit Schemes" dialog.
+
 ![img.png](xcode-open-edit-scheme.png)
+
 First click "Product" in the menu bar.
 
 Second hover over "Scheme" towards the bottom of the menu.
@@ -94,6 +96,7 @@ Third click "Edit Scheme..."
 Finally, to ensure that you can debug a build on macOS with Xcode, you will need to disable document version debugging.
 
 To do this, in the resulting scheme editor, untick the box that says "Allow debugging when browsing versions" as shown in the below image.
+
 ![img.png](xcode-disable-document-version-debug.png)
 
 Failure to do so will result in the build throwing an error when it's ran.
