@@ -103,6 +103,7 @@ Failure to do so will result in the build throwing an error when it's ran.
 
 ### Special note about Apple Silicon Macs
 Apple Silicon Macs may require an additional step to ensure the viewer can be ran from Xcode. If "My Mac (Rosetta)" is not an available run target, follow these steps:
+
 <img width="615" alt="image" src="https://github.com/secondlife/viewer/assets/341813/9b835c4a-bea0-4f7e-b8a1-960d5c8b570b">
 
 1. Click "Product" in the menu bar
