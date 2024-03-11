@@ -69,10 +69,10 @@ Refer to the Configuring section in [Build Instructions](building.md#step-3---co
 If you have errors about packages such as `havok_source` and other proprietary libraries, follow these steps:
 * For proprietary library builds:
   * First make sure that you have access to our proprietary libraries.  If you know you have access, make sure you have generated a GitHub fine grained personal access token for the appropriate 3p repos.
-  * If you do not have access, and you are not a Linden employee or contractor, more than likely you're not supposed to have access.  See next step.
+  * If you do not have access, and you are not a Linden employee or contractor, more than likely you're not supposed to have access.  See next step.  If you are, and you've set all the correct variables - delete your build folder, run the setup script again, and re-run `autobuild configure`.
 * For open source builds:
   * First check the build configuration you attempted to build with
-  * If the build configuration is 
+  * If the build configuration is `Release` or `RelWithDebInfo` - you're probably configuring with the wrong configuration.  Check your `AUTOBUILD_CONFIGURATION` environment variable.  You can set it at any time to `RelWithDebInfoOS` or `ReleaseOS`.
 
 ## Building with Xcode
 Before you're ready to build, you will need to make some modifications to the Xcode project.
