@@ -20,7 +20,7 @@ Set up your repository
 
 ```bash
 # Add the LL upstream remote
-git remote add upstream https://bitbucket.org/lindenlab/viewer.git
+git remote add upstream https://github.com/secondlife/viewer.git
 
 # Fetch the upstream refs
 git fetch upstream
