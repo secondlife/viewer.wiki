@@ -11,7 +11,7 @@ Merging the whitespace changes into your branch is a straightforward process tha
 ### Prerequisites
 
 In order to seamlessly merge the whitespace changes into your branch, it should already be up to date with LL's 2024/04/24 [fc71a9c1](https://github.com/secondlife/viewer/commit/fc71a9c1ed96cb1cb97124e3cceabdfa11e1cc75).
-(After Maint X release) the whitespace changes are located the `main` branch. 
+(After Maint X release) the whitespace changes are located in the `main` branch. 
 
 
 ### Instructions
