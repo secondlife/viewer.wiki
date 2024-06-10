@@ -11,7 +11,7 @@ Merging the whitespace changes into your branch is a straightforward process tha
 ### Prerequisites
 
 In order to seamlessly merge the whitespace changes into your branch, it should already be up to date with LL's 2024/04/24 [fc71a9c1](https://github.com/secondlife/viewer/commit/fc71a9c1ed96cb1cb97124e3cceabdfa11e1cc75).
-Current whitespace changes are located in the [marchcat/w-whitespace](https://github.com/secondlife/viewer/tree/marchcat/w-whitespace) branch, so it should be used until released. If you do this merge after Maint X release, the same should be done with the `main` branch. 
+(After Maint X release) the whitespace changes are located the `main` branch. 
 
 
 ### Instructions
@@ -38,7 +38,7 @@ git pull origin master
 git checkout -b spaces-merge
 
 # Merge whitespace changes from whitespace branch
-git merge --no-commit --no-ff -Xignore-all-space -Xignore-space-at-eol upstream/marchcat/w-whitespace spaces-merge
+git merge --no-commit --no-ff -Xignore-all-space -Xignore-space-at-eol upstream/main spaces-merge
 
 # At this point, your merge may have conflicts depending on your viewer. Let's check them
 git diff --name-only --diff-filter=U
