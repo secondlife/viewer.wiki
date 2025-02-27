@@ -16,11 +16,11 @@ default
 }
 ~~~
 
-Make an water_exclusion_surface object by dragging the script from inventory onto a new prim. Take the prim to your inventory and name it water_exclusion_surface.
+Make a water_exclusion_surface object by dragging the script from inventory onto a new prim. Take the prim to your inventory and name it water_exclusion_surface.
 
 Rez the water_exclusion_surface prim onto a water surface.
 
-Check above the water example:
+Check the above-the-water example:
 
 Doesn't matter the water, if a hole is not present that conforms to the shape of the object per the above water attached screenshot fail this
     
