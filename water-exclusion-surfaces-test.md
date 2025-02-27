@@ -32,11 +32,11 @@ There should be an unrefracted view to the sky or any other "above water" elemen
     
 ![410886267-e443bbc1-70db-4f86-b534-ff0a5c45c316](https://github.com/user-attachments/assets/d61d7c3d-ef15-4f3a-99c1-53cd9b01bf3a)
 
-Attach an water_exclusion_surface object to your avatar.
+Attach a water_exclusion_surface object to your avatar.
 
 If the water_exclusion_surface object works against water, fail. water_exclusion_surface object should never work against water when attached.
 
-Watch another avatar wearing an water_exclusion_surface object.
+Watch another avatar wearing a water_exclusion_surface object.
 
 If the water_exclusion_surface object works against water, fail.
 
@@ -50,10 +50,10 @@ Mirror (reflective object) - The reflective object will not become invisible bec
 
 Shininess (specular) - If the specular Blinn Phong texture is not set to blank, the object will not be invisible.
 
-Mirror (Reflection probe) - a reflection probe can be made to also be an water_exclusion_surface object. An water_exclusion_surface object can be made into a Reflection probe, but it will lose its water_exclusion_surface object attribute.
+Mirror (Reflection probe) - a reflection probe can be made to also be a water_exclusion_surface object. A water_exclusion_surface object can be made into a Reflection probe, but it will lose its water_exclusion_surface object attribute.
 
-Transparency - Transparency is changed to 0% transparent and becomes an water_exclusion_surface object. Adding any transparency to an water_exclusion_surface object removes its invisiprim attribute.
+Transparency - Transparency is changed to 0% transparent and becomes a water_exclusion_surface object. Adding any transparency to a water_exclusion_surface object removes its invisiprim attribute.
 
-Glow - the glow parameter does not appear to have any effect on an water_exclusion_surface object.
+Glow - the glow parameter does not appear to have any effect on a water_exclusion_surface object.
 
-PBR - If an object has a PBR material it will not change to an water_exclusion_surface object when the water_exclusion_surface script is applied.
+PBR - If an object has a PBR material it will not change to a water_exclusion_surface object when the water_exclusion_surface script is applied.
